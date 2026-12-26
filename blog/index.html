@@ -1,235 +1,177 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tesla &amp; EV Blog | US Pricing and Ownership Guides</title>
-<meta name="description" content="Practical Tesla price, insurance, charging and ownership guides for US buyers. Compare costs, understand fees and make a more informed EV purchase.">
-<meta name="robots" content="index, follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tesla buying and ownership guides | US prices and costs</title>
+<meta name="description" content="Compare Tesla prices, monthly payments, insurance, repairs and charging. Explore 16 guides with practical examples and interactive worksheets.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="google-site-verification" content="FWrX2vy-J4xjHthjgB5HoOyfY0BDs-50eKfYe9muQok">
 <link rel="canonical" href="https://tesla-price-calculator-us.vercel.app/blog/">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
-body{background:#fff;color:#111;line-height:1.7}
-header{border-bottom:1px solid #e5e7eb;position:sticky;top:0;background:#fff;z-index:10}
-.nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#111;font-weight:600}
-.dot{width:9px;height:9px;border-radius:50%;background:#dc2626}
-.menu-btn{display:none;background:none;border:1px solid #e5e7eb;border-radius:8px;padding:8px 10px}
-.links{display:flex;gap:18px;flex-wrap:wrap}
-.links a{text-decoration:none;color:#4b5563;font-size:14px}
-.links a:hover{color:#111}
-.mobile-menu{display:none;flex-direction:column;gap:10px;padding:0 20px 14px}
-.mobile-menu.active{display:flex}
-.mobile-menu a{text-decoration:none;color:#4b5563;font-size:14px}
-@media(max-width:720px){.links{display:none}.menu-btn{display:block}}
-main{max-width:1100px;margin:0 auto;padding:40px 20px 60px;display:grid;gap:24px}
-h1{font-size:clamp(28px,5vw,42px);font-weight:600;letter-spacing:-.02em}
-.sub{color:#4b5563;margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.card{border:1px solid #e5e7eb;border-radius:16px;overflow:hidden;text-decoration:none;color:#111;display:flex;flex-direction:column;transition:box-shadow .2s ease,transform .2s ease;cursor:pointer}
-.card:hover{box-shadow:0 10px 40px -20px rgba(15,23,42,.8)}
-.card-img-wrap{overflow:hidden}
-.card img{width:100%;height:220px;object-fit:cover;transition:transform .3s ease}
-.card:hover img{transform:scale(1.03)}
-.card-body{padding:18px 20px;display:grid;gap:10px;flex:1}
-.meta-top{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.08em}
-.card-body h2{font-size:20px;font-weight:600;line-height:1.4}
-.card-body p{color:#4b5563;font-size:14px;line-height:1.7}
-.readmore{margin-top:auto;display:inline-flex;align-items:center;gap:6px;color:#2563eb;font-weight:500;font-size:14px}
-footer{border-top:1px solid #e5e7eb}
-.fi{max-width:1100px;margin:0 auto;padding:26px 20px;text-align:center;display:grid;gap:10px}
-.fl{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
-.fl a{color:#4b5563;text-decoration:none;font-size:14px}
-.fc{color:#6b7280;font-size:14px}
-/* Shared sticky navigation and responsive menu */
-header{position:sticky!important;top:0;z-index:1000;background:#fff}
-header .nav{position:relative}
-.menu-btn{display:none;align-items:center;justify-content:center;background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:8px 11px;font-size:18px;line-height:1;cursor:pointer;color:#111}
-.links{display:flex;gap:18px;flex-wrap:wrap}
-.mobile-menu{position:absolute;left:0;right:0;top:100%;display:block;background:#fff;border-bottom:1px solid #e5e7eb;box-shadow:0 10px 30px -20px rgba(15,23,42,.9);transform:translateY(-8px);opacity:0;visibility:hidden;pointer-events:none;transition:transform .2s ease,opacity .2s ease,visibility .2s ease}
-.mobile-menu.active{transform:translateY(0);opacity:1;visibility:visible;pointer-events:auto}
-.mobile-menu-inner{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;padding:8px 20px}
-.mobile-menu a{display:block;text-decoration:none;color:#4b5563;font-size:14px;padding:12px 0}
-.mobile-menu a:hover,.links a:hover{color:#111}
-@media(max-width:720px){.links{display:none!important}.menu-btn{display:inline-flex}.mobile-menu{display:block}}
-@media(min-width:721px){.mobile-menu{display:none!important}}
+<link rel="icon" href="/img/favicon.ico.png" type="image/png">
+<meta property="og:title" content="Tesla buying and ownership guides | US prices and costs">
+<meta property="og:description" content="Compare Tesla prices, monthly payments, insurance, repairs and charging. Explore 16 guides with practical examples and interactive worksheets.">
+<meta property="og:url" content="https://tesla-price-calculator-us.vercel.app/blog/">
+<meta property="og:site_name" content="Tesla Price Calculator US">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tesla-price-calculator-us.vercel.app/img/tesla-battery-health-used-model-3-model-y.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tesla buying and ownership guides | US prices and costs">
+<meta name="twitter:description" content="Compare Tesla prices, monthly payments, insurance, repairs and charging. Explore 16 guides with practical examples and interactive worksheets.">
+<meta name="twitter:image" content="https://tesla-price-calculator-us.vercel.app/img/tesla-battery-health-used-model-3-model-y.webp">
 
-/* Mobile navigation stability fix */
-header{overflow:visible!important;isolation:isolate}
-@media(max-width:720px){
-  .mobile-menu{position:fixed!important;left:0;right:0;top:var(--menu-top,72px)!important;max-height:calc(100dvh - var(--menu-top,72px));overflow-y:auto;overscroll-behavior:contain;z-index:1001;}
-  header{z-index:1002}
-}
-
-/* Shared homepage navigation: fixed header and identical responsive menu */
-body{padding-top:var(--site-header-height,58px)}
-header{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%;z-index:1002!important;background:#fff!important;overflow:visible!important;isolation:isolate}
-header .nav{position:relative}
-.mobile-menu{position:fixed!important;left:0;right:0;top:var(--menu-top,72px)!important;max-height:calc(100dvh - var(--menu-top,72px));overflow-y:auto;overscroll-behavior:contain;z-index:1001}
-@media(max-width:720px){.links{display:none!important}.menu-btn{display:inline-flex!important;align-items:center;justify-content:center}.mobile-menu{display:block}}
-@media(min-width:721px){.mobile-menu{display:none!important}}
-
-/* Force /blog/ mobile dropdown and every link to occupy the full row and align left */
-#mobileMenu{ text-align:left!important; }
-#mobileMenu .mobile-menu-inner{
-  display:flex!important;flex-direction:column!important;align-items:stretch!important;
-  justify-content:flex-start!important;width:100%!important;max-width:none!important;
-  margin:0!important;padding:8px 20px 14px!important;box-sizing:border-box!important;
-  text-align:left!important;
-}
-#mobileMenu .mobile-menu-inner>a{
-  display:block!important;float:none!important;position:static!important;
-  width:100%!important;max-width:none!important;align-self:stretch!important;
-  margin:0!important;padding:12px 0!important;text-align:left!important;text-indent:0!important;
-}
-</style>
-<link rel="icon" href="/favicon.ico" sizes="any" type="image/x-icon"><style>.logo{white-space:nowrap!important;flex:0 0 auto!important;min-width:0!important;font-size:clamp(12px,3.6vw,15px)!important;gap:8px!important}.logo span{white-space:nowrap!important;display:inline-block!important}.logo img{display:block!important;width:30px!important;height:30px!important;max-width:30px!important;object-fit:contain!important;flex:0 0 30px!important}.nav{flex-wrap:nowrap!important;gap:10px!important}@media(max-width:380px){.logo{font-size:12px!important;gap:6px!important}.logo img{width:27px!important;height:27px!important;max-width:27px!important;flex-basis:27px!important}}</style></head>
+<link rel="stylesheet" href="/blog/guides.css">
+<script src="/blog/guides.js" defer></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/how-to-check-tesla-battery-health.html",
+      "name": "Used Tesla battery health checklist"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-lease-vs-buy-2026-cost-comparison-usa.html",
+      "name": "Lease vs buy break-even calculator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-3-vs-model-y-total-ownership-cost-2026-usa.html",
+      "name": "Model 3 vs Y five-year ownership worksheet"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-3-price-in-usa-2026.html",
+      "name": "Model 3 price by trim and loan term"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-y-price-in-usa-2026.html",
+      "name": "Model Y price and family budget"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-s-price-in-usa-2026.html",
+      "name": "Comparing used Model S listings"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-y-juniper-2026-vs-model-3-highland-which-to-buy-usa.html",
+      "name": "Juniper vs Highland for family trips"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-insurance-cost-usa-2026.html",
+      "name": "US and California insurance costs"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-charging-cost-2026-home-vs-supercharger-usa.html",
+      "name": "Home vs Supercharger cost calculator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-y-depreciation-2026-resale-value-1-3-5-years-usa.html",
+      "name": "Model Y resale value and loan equity"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-battery-replacement-cost-usa-2026.html",
+      "name": "Model 3 and Y battery replacement costs"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-y-recalls-2026-vin-check-free-repairs-usa.html",
+      "name": "Model Y recall lookup and service records"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-fsd-subscription-cost-2026-99-month-worth-it-usa.html",
+      "name": "FSD subscription cost per day of use"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-software-update-2026-fsd-14-2-14-3-emergency-drive-away-usa.html",
+      "name": "Reading Tesla software and FSD versions"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-model-3-2026-updates-16-inch-screen-range-performance-usa.html",
+      "name": "Model 3 screen, range and power changes"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "url": "https://tesla-price-calculator-us.vercel.app/blog/tesla-cybertruck-production-wind-down-2027-what-buyers-owners-should-know-usa.html",
+      "name": "Cybertruck production and purchase decisions"
+    }
+  ]
+}</script>
+</head>
 <body>
-<header>
-<nav class="nav">
-<a class="logo" href="../index.html"><img class="site-logo" src="../img/favicon.ico.png" alt="" width="30" height="30"><span>Tesla Price Calculator US</span></a>
-<button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="mobileMenu" aria-expanded="false">☰</button>
-<div class="links"><a href="../index.html">Home</a><a href="./">Blog</a><a href="../about.html">About Us</a><a href="../privacy.html">Privacy Policy</a><a href="../contact.html">Contact Us</a></div>
-</nav>
-<div class="mobile-menu" id="mobileMenu"><div class="mobile-menu-inner">
-<a href="../index.html">Home</a><a href="./">Blog</a><a href="../about.html">About Us</a><a href="../privacy.html">Privacy Policy</a><a href="../contact.html">Contact Us</a>
-</div></div>
-</header>
-<script>(function(){
-  const button=document.getElementById('menuBtn');
-  const menu=document.getElementById('mobileMenu');
-  const header=document.querySelector('header');
-  if(!button||!menu||!header)return;
-  const root=document.documentElement;
-  let previousOverflow='';
-  const syncHeaderHeight=()=>root.style.setProperty('--site-header-height',header.offsetHeight+'px');
-  syncHeaderHeight();
-  if('ResizeObserver' in window){new ResizeObserver(syncHeaderHeight).observe(header);}
-  window.addEventListener('resize',syncHeaderHeight);
-  const close=()=>{
-    menu.classList.remove('active');
-    button.setAttribute('aria-expanded','false');
-    button.setAttribute('aria-label','Open navigation menu');
-    root.style.overflow=previousOverflow;
-  };
-  const open=()=>{
-    const headerBottom=header.getBoundingClientRect().bottom;
-    menu.style.setProperty('--menu-top',Math.max(0,headerBottom)+'px');
-    previousOverflow=root.style.overflow;
-    menu.classList.add('active');
-    button.setAttribute('aria-expanded','true');
-    button.setAttribute('aria-label','Close navigation menu');
-    root.style.overflow='hidden';
-  };
-  button.addEventListener('click',event=>{
-    event.preventDefault();
-    event.stopPropagation();
-    if(menu.classList.contains('active'))close();else open();
-  });
-  menu.addEventListener('click',event=>{
-    event.stopPropagation();
-    if(event.target.closest('a'))close();
-  });
-  document.addEventListener('click',event=>{
-    if(!button.contains(event.target)&&!menu.contains(event.target))close();
-  });
-  document.addEventListener('keydown',event=>{if(event.key==='Escape')close();});
-  window.addEventListener('resize',()=>{if(window.innerWidth>720)close();});
-})();</script>
-<main>
-  <section>
-    <h1>Tesla &amp; EV Ownership Guides</h1>
-    <p class="sub">Research-led explainers for US shoppers and owners: purchase prices, charging, insurance, battery repairs, recalls and software updates.</p>
-    <p class="sub">Use the <a href="../index.html">Tesla price calculator</a> to estimate taxes, fees, incentives and monthly payments, then explore the guides below for the costs and ownership details a purchase price alone cannot show.</p>
-  </section>
-  <section class="card" style="padding:20px;display:grid;gap:10px">
-    <h2 style="font-size:19px">Start with a practical ownership question</h2><p>Need a complete budget? Compare <a href="tesla-model-3-vs-model-y-total-ownership-cost-2026-usa.html">Model 3 vs Model Y ownership costs</a>, <a href="tesla-model-y-depreciation-2026-resale-value-1-3-5-years-usa.html">Model Y depreciation</a> and <a href="tesla-lease-vs-buy-2026-cost-comparison-usa.html">lease vs buy costs</a> alongside insurance, loan payments and charging.</p>
-    <p>Comparing the full cost of a Tesla? Start with the <a href="tesla-charging-cost-2026-home-vs-supercharger-usa.html">home charging vs. Supercharger cost guide</a>, review <a href="tesla-insurance-cost-usa-2026.html">Tesla insurance costs</a>, and understand <a href="tesla-battery-replacement-cost-usa-2026.html">battery replacement and warranty considerations</a>.</p>
-    <p>For purchase planning, compare the <a href="tesla-model-3-price-in-usa-2026.html">Model 3 price breakdown</a> with the <a href="tesla-model-y-price-in-usa-2026.html">Model Y price breakdown</a>, then enter your own assumptions in the calculator. Prices, incentives and operating costs vary by location and change over time; check the linked primary sources in each guide before relying on a figure.</p>
-  </section>
-  <div class="grid">
-    <a class="card" href="how-to-check-tesla-battery-health.html"><div class="card-img-wrap"><img src="/img/tesla-battery-health-used-model-3-model-y.webp" width="1200" height="675" alt="Illustration of a silver electric crossover connected to an AC charger in a garage" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Dec 22, 2026 • 6 min read</span><h2>How to Check Tesla Battery Health Before Buying a Used Model 3 or Model Y</h2><p>Find the Battery Health screen, read the full test result and know what to ask a used Tesla seller.</p><span class="readmore">Read More →</span></div></a>
-<a class="card" href="tesla-model-y-depreciation-2026-resale-value-1-3-5-years-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/DZ4PNGry/adc501a6-3a7d-49ab-ac0c-b8965f5e0f2d.png" alt="Tesla Model Y depreciation and resale value after one, three and five years" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 22, 2026 • 11 min read</span><h2>Tesla Model Y Depreciation in 2026: 1, 3 & 5-Year Resale Value</h2><p>See evidence-based depreciation benchmarks, resale factors, mileage effects and practical ways to protect your Model Y's value.</p><span class="readmore">Read More →</span></div></a><a class="card" href="tesla-fsd-subscription-cost-2026-99-month-worth-it-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/R0wRTV4y/67fc1468-47f9-496b-bbb5-15a87ee22d0c.png" alt="Tesla FSD subscription cost in 2026, $99 per month, features and safety" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 13, 2026 • 10 min read</span><h2>Tesla FSD Subscription Cost in 2026: Is $99 Per Month Worth It?</h2><p>See what the $99 monthly FSD (Supervised) subscription includes, its safety limits, eligibility rules and how to decide if it fits your driving.</p><span class="readmore">Read More →</span></div></a><a class="card" href="tesla-charging-cost-2026-home-vs-supercharger-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/Vshf0jGH/eae0f05d-0755-4e03-8799-7a13455f346a.png" alt="Tesla charging cost 2026 home charging versus Supercharger price comparison" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 9, 2026 • 10 min read</span><h2>Tesla Charging Cost in 2026: Home vs Supercharger Prices in the USA</h2><p>Compare home charging costs, Supercharger prices, monthly electricity budgets and practical ways to save in the USA.</p><span class="readmore">Read More →</span></div></a><a class="card" href="tesla-model-y-recalls-2026-vin-check-free-repairs-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/26rjr9ZR/8522845d-6efc-4236-90a8-12061b40bb63.png" alt="2026 Tesla Model Y recall inspection and VIN check guide" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 8, 2026 • 9 min read</span><h2>2026 Tesla Model Y Recalls: VIN Check, Affected Vehicles &amp; Free Repairs</h2><p>Learn how to check your VIN, understand recent NHTSA campaigns and arrange eligible free recall repairs in the USA.</p><span class="readmore">Read More →</span></div></a>
-<a class="card" href="tesla-cybertruck-production-wind-down-2027-what-buyers-owners-should-know-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/8c55x3h4/1175c549-fb6e-48d9-8a52-2d3ad8a502b2.png" alt="Tesla Cybertruck at a Texas factory illustrating the 2027 production wind-down" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 7, 2026 • 10 min read</span><h2>Tesla Cybertruck Production Wind-Down: What 2027 Means for Buyers and Owners</h2><p>What Tesla has confirmed about the Texas factory, what remains uncertain, and what US buyers and current owners should consider next.</p><span class="readmore">Read More →</span></div></a>
-<a class="card" href="tesla-software-update-2026-fsd-14-2-14-3-emergency-drive-away-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/DyTxsxYF/3246ba5f-6cee-49ec-b96f-de290a83f988.png" alt="Tesla 2026 software update featuring FSD 14.2 and Emergency Drive Away" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 6, 2026 • 8 min read</span><h2>Tesla Software Update 2026: FSD 14.2, 14.3.13 & Emergency Drive Away</h2><p>Understand FSD 14.2.2.6, the newer 14.3.13 rollout, Emergency Drive Away and feature availability for US Tesla owners.</p><span class="readmore">Read More →</span></div></a>
-    <a class="card" href="tesla-model-3-2026-updates-16-inch-screen-range-performance-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/nV9r9mRK/fc3b97e5-6a84-449d-bf34-c87ef5d42ffd.png" alt="2026 Tesla Model 3 update with 16-inch touchscreen, range and performance changes" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 5, 2026 • 9 min read</span><h2>2026 Tesla Model 3 Updates: 16-Inch Screen, Range &amp; Performance</h2><p>See what changed across the US lineup, from the larger display to updated Performance power, range and Premium AWD acceleration.</p><span class="readmore">Read More →</span></div></a>
-
-    <a class="card" href="tesla-battery-replacement-cost-usa-2026.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/zXGnbjDk/5afda97d-4a26-410e-8bfe-993781d21bd1.png" alt="Tesla battery replacement cost guide for Model 3 and Model Y in the USA" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 4, 2026 • 12 min read</span><h2>Tesla Battery Replacement Cost in USA (2026): Model 3 &amp; Model Y</h2><p>Compare realistic replacement estimates, warranty coverage, repair options and battery health before approving a costly repair.</p><span class="readmore">Read More →</span></div></a>
-
-
-    <a class="card" href="tesla-insurance-cost-usa-2026.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/wTQ97tkX/IMG-20261103-WA5597.jpg" alt="Tesla insurance cost and coverage guide for US drivers" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Nov 3, 2026 • 10 min read</span><h2>Tesla Insurance Cost 2026: Monthly Rates by Model</h2><p>Compare published Tesla insurance estimates, insurers, coverage options and practical ways to lower your premium.</p><span class="readmore">Read More →</span></div></a>
-
-    <a class="card" href="tesla-model-s-price-in-usa-2026.html">
-      <div class="card-img-wrap">
-        <img src="https://i.postimg.cc/TYzrr0Bz/IMG-20261101-WA3661.jpg" alt="Tesla Model S price in USA luxury EV cost 2026" loading="lazy">
-      </div>
-      <div class="card-body">
-        <span class="meta-top">Reviewed: Nov 2, 2026 • 8 min read</span>
-        <h2>Tesla Model S in USA 2026: Production Status, Used Prices & Ownership Costs</h2>
-        <p>Tesla Model S production status, pre-owned inventory availability and used ownership costs for US buyers.</p>
-        <span class="readmore">Read More →</span>
-      </div>
-    </a>
-
-    <a class="card" href="tesla-model-y-price-in-usa-2026.html">
-      <div class="card-img-wrap">
-        <img src="https://i.postimg.cc/wj1GBwDy/IMG-20261101-WA8936.jpg" alt="Tesla Model Y price in USA 2026" loading="lazy">
-      </div>
-      <div class="card-body">
-        <span class="meta-top">Updated: Nov 2026 • 8 min read</span>
-        <h2>Tesla Model Y Price in USA - How Much Does It Cost in 2026?</h2>
-        <p>Tesla Model Y price in USA 2026: trims, destination fees, taxes, state incentives and monthly payment estimates.</p>
-        <span class="readmore">Read More →</span>
-      </div>
-    </a>
-
-    <a class="card" href="tesla-model-3-price-in-usa-2026.html">
-      <div class="card-img-wrap">
-        <img src="https://i.postimg.cc/NfDcXCyf/IMG-20261101-WA3843.jpg" alt="Tesla Model 3 price in USA 2026 full cost breakdown" loading="lazy">
-      </div>
-      <div class="card-body">
-        <span class="meta-top">Updated: Nov 2026 • 8 min read</span>
-        <h2>Tesla Model 3 Price in USA 2026 - Full Cost Breakdown</h2>
-        <p>Tesla Model 3 price in USA 2026: trims, destination fees, taxes, state incentives and monthly payment estimates.</p>
-        <span class="readmore">Read More →</span>
-      </div>
-    </a>
-
-    <a class="card" href="tesla-model-y-juniper-2026-vs-model-3-highland-which-to-buy-usa.html">
-      <div class="card-img-wrap">
-        <img src="https://i.postimg.cc/rFzrDG4b/IMG-20261101-WA7282.jpg" alt="Tesla Model Y Juniper 2026 price USA" loading="lazy">
-      </div>
-      <div class="card-body">
-        <span class="meta-top">Reviewed: Nov 2, 2026 • 11 min read</span>
-        <h2>Tesla Model Y Juniper vs Model 3 Highland (2026)</h2>
-        <p>Compare current Model Y and Model 3 starting prices, range, space and family fit.</p>
-        <span class="readmore">Read More →</span>
-      </div>
-    </a>
-  
-<a class="card" href="tesla-lease-vs-buy-2026-cost-comparison-usa.html"><div class="card-img-wrap"><img src="https://i.postimg.cc/Hsx6WFx9/4bbb38f9-0e36-411c-8615-d7c0c401e6d4.png" alt="Tesla lease vs buy in 2026 comparison for US drivers" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Dec 2, 2026 • 12 min read</span><h2>Tesla Lease vs Buy in 2026: Which Costs Less?</h2><p>Compare Tesla lease and finance terms, mileage limits, upfront fees, tax considerations and long-term ownership costs before choosing.</p><span class="readmore">Read More →</span></div></a>
-
-<a class="card" href="tesla-model-3-vs-model-y-total-ownership-cost-2026-usa.html"><div class="card-img-wrap"><img src="../img/63ac18a1-f32b-4d0d-b418-88de5d2bbc81.png" alt="Tesla Model 3 and Model Y total ownership cost comparison in 2026" loading="lazy"></div><div class="card-body"><span class="meta-top">Published: Dec 7, 2026 • 12 min read</span><h2>Tesla Model 3 vs Model Y: 2026 Total Ownership Cost</h2><p>Compare purchase price, charging, insurance, tires, maintenance and resale value for US buyers.</p><span class="readmore">Read More →</span></div></a>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar">
+<a class="brand" href="/"><img src="/img/favicon.ico.png" alt="" width="30" height="30">Tesla Price Calculator US</a>
+<nav aria-label="Main"><a href="/">Calculator</a><a href="/blog/">Blog</a><a href="/about.html">About Us</a><a href="/privacy.html">Privacy Policy</a><a href="/contact.html">Contact Us</a></nav>
+<details class="mobile"><summary>Menu</summary><nav aria-label="Mobile"><a href="/">Calculator</a><a href="/blog/">Blog</a><a href="/about.html">About Us</a><a href="/privacy.html">Privacy Policy</a><a href="/contact.html">Contact Us</a></nav></details>
+</div></header>
+<main id="main">
+<div class="mast"><span class="kicker">US buyer’s library</span><h1>Tesla buying &amp; ownership guides</h1><p class="intro">From your first quote to your next trade-in. Compare costs here or <a href="/">calculate your monthly payment</a>.</p></div>
+<div id="filters" hidden><div class="topics"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">Buying</button><button type="button" aria-pressed="false">Used cars</button><button type="button" aria-pressed="false">Running costs</button><button type="button" aria-pressed="false">Service</button><button type="button" aria-pressed="false">Software</button></div><input type="search" placeholder="Search guides…" aria-label="Search guides"></div>
+<p id="count" role="status">16 guides</p><div class="cards"><a class="card" href="/blog/how-to-check-tesla-battery-health.html" data-topic="Used cars"><figure><img src="/img/tesla-battery-health-used-model-3-model-y.webp" alt="Illustration of a silver electric crossover connected to an AC charger in a garage" fetchpriority="high" decoding="async"></figure>
+<div><span class="kicker">Used cars</span><h2>Used Tesla battery health checklist</h2><p>Request the right records, interpret a battery health percentage and plan a used Model 3 or Y viewing.</p></div></a>
+<a class="card" href="/blog/tesla-lease-vs-buy-2026-cost-comparison-usa.html" data-topic="Buying"><figure><img src="https://i.postimg.cc/Hsx6WFx9/4bbb38f9-0e36-411c-8615-d7c0c401e6d4.png" alt="Tesla lease vs buy comparison in 2026, showing the main cost and ownership trade-offs for US buyers" fetchpriority="high" decoding="async"></figure>
+<div><span class="kicker">Buying</span><h2>Lease vs buy break-even calculator</h2><p>Compare 36 months of lease and loan payments, resale, mileage and return fees to find the break-even sale price.</p></div></a>
+<a class="card" href="/blog/tesla-model-3-vs-model-y-total-ownership-cost-2026-usa.html" data-topic="Running costs"><figure><img src="../img/63ac18a1-f32b-4d0d-b418-88de5d2bbc81.png" alt="Tesla Model 3 sedan and Model Y SUV parked side by side, comparing electric vehicle ownership costs" fetchpriority="high" decoding="async"></figure>
+<div><span class="kicker">Running costs</span><h2>Model 3 vs Y five-year ownership worksheet</h2><p>Compare Model 3 and Model Y energy, insurance, upkeep and resale over 60,000 miles with adjustable inputs.</p></div></a>
+<a class="card" href="/blog/tesla-model-3-price-in-usa-2026.html" data-topic="Buying"><figure><img src="https://i.postimg.cc/NfDcXCyf/IMG-20261101-WA3843.jpg" alt="Tesla Model 3 price in USA 2026 full cost breakdown" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Buying</span><h2>Model 3 price by trim and loan term</h2><p>See how $36,990 becomes $41,834, then compare four US trims and the interest on 60- and 72-month loans.</p></div></a>
+<a class="card" href="/blog/tesla-model-y-price-in-usa-2026.html" data-topic="Buying"><figure><img src="https://i.postimg.cc/wj1GBwDy/IMG-20261101-WA8936.jpg" alt="Tesla Model Y price in USA 2026" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Buying</span><h2>Model Y price and family budget</h2><p>Compare five Model Y configurations, then test how parking, charging and insurance affect a $1,200 household budget.</p></div></a>
+<a class="card" href="/blog/tesla-model-s-price-in-usa-2026.html" data-topic="Used cars"><figure><img src="https://i.postimg.cc/TYzrr0Bz/IMG-20261101-WA3661.jpg" alt="Tesla Model S price in USA luxury EV cost 2026" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Used cars</span><h2>Comparing used Model S listings</h2><p>Use two sample listings to find the price that covers transport, new tires and sales tax on a used Model S.</p></div></a>
+<a class="card" href="/blog/tesla-model-y-juniper-2026-vs-model-3-highland-which-to-buy-usa.html" data-topic="Buying"><figure><img src="https://i.postimg.cc/rFzrDG4b/IMG-20261101-WA7282.jpg" alt="Tesla Model Y Juniper 2026 price USA" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Buying</span><h2>Juniper vs Highland for family trips</h2><p>Try a family loading test, compare range on a familiar route and work out the extra cost per trip for the crossover.</p></div></a>
+<a class="card" href="/blog/tesla-insurance-cost-usa-2026.html" data-topic="Running costs"><figure><img src="https://i.postimg.cc/wTQ97tkX/IMG-20261103-WA5597.jpg" alt="Tesla Model 3, Model Y and Model S insurance cost guide for US drivers in 2026" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Running costs</span><h2>US and California insurance costs</h2><p>Compare monthly premiums by model in two published datasets and convert your own insurance quote to a monthly rate.</p></div></a>
+<a class="card" href="/blog/tesla-charging-cost-2026-home-vs-supercharger-usa.html" data-topic="Running costs"><figure><img src="https://i.postimg.cc/Vshf0jGH/eae0f05d-0755-4e03-8799-7a13455f346a.png" alt="Tesla home charging and Supercharger cost comparison in 2026" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Running costs</span><h2>Home vs Supercharger cost calculator</h2><p>Estimate a mixed home and Supercharger bill, calculate a 20% to 80% charge and compare the cost per mile.</p></div></a>
+<a class="card" href="/blog/tesla-model-y-depreciation-2026-resale-value-1-3-5-years-usa.html" data-topic="Used cars"><figure><img src="https://i.postimg.cc/DZ4PNGry/adc501a6-3a7d-49ab-ac0c-b8965f5e0f2d.png" alt="Tesla Model Y depreciation in 2026 showing estimated value loss over one, three and five years" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Used cars</span><h2>Model Y resale value and loan equity</h2><p>Estimate first-year depreciation from offers and compare three- and five-year benchmarks with your loan balance.</p></div></a>
+<a class="card" href="/blog/tesla-battery-replacement-cost-usa-2026.html" data-topic="Service"><figure><img src="https://i.postimg.cc/zXGnbjDk/5afda97d-4a26-410e-8bfe-993781d21bd1.png" alt="Tesla battery replacement cost in the USA for Model 3 and Model Y, including battery pack and service information" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Service</span><h2>Model 3 and Y battery replacement costs</h2><p>Read the parts and labor breakdown of a reported Model 3 repair and compare two battery bids including hidden extras.</p></div></a>
+<a class="card" href="/blog/tesla-model-y-recalls-2026-vin-check-free-repairs-usa.html" data-topic="Service"><figure><img src="https://i.postimg.cc/26rjr9ZR/8522845d-6efc-4236-90a8-12061b40bb63.png" alt="White electric SUV undergoing a diagnostic inspection at a modern automotive service center" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Service</span><h2>Model Y recall lookup and service records</h2><p>Use Tesla and NHTSA lookups, match campaign numbers to service receipts and keep a checklist for a used Model Y.</p></div></a>
+<a class="card" href="/blog/tesla-fsd-subscription-cost-2026-99-month-worth-it-usa.html" data-topic="Software"><figure><img src="https://i.postimg.cc/R0wRTV4y/67fc1468-47f9-496b-bbb5-15a87ee22d0c.png" alt="Tesla FSD subscription cost in 2026 with a $99 monthly price and supervised driving features" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Software</span><h2>FSD subscription cost per day of use</h2><p>Compare occasional and full-year FSD use, count billing periods and estimate your cost per useful day.</p></div></a>
+<a class="card" href="/blog/tesla-software-update-2026-fsd-14-2-14-3-emergency-drive-away-usa.html" data-topic="Software"><figure><img src="https://i.postimg.cc/DyTxsxYF/3246ba5f-6cee-49ec-b96f-de290a83f988.png" alt="Tesla 2026 software update graphic highlighting FSD 14.2 and Emergency Drive Away for US owners" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Software</span><h2>Reading Tesla software and FSD versions</h2><p>Match two Tesla software builds to FSD 14.2 and 14.3 and check which features appear on your car.</p></div></a>
+<a class="card" href="/blog/tesla-model-3-2026-updates-16-inch-screen-range-performance-usa.html" data-topic="Buying"><figure><img src="https://i.postimg.cc/nV9r9mRK/fc3b97e5-6a84-449d-bf34-c87ef5d42ffd.png" alt="Pearl white electric sedan at sunset illustrating the 2026 Tesla Model 3 update" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Buying</span><h2>Model 3 screen, range and power changes</h2><p>Compare the reported 16-inch display, range, power and acceleration changes by trim before buying an inventory car.</p></div></a>
+<a class="card" href="/blog/tesla-cybertruck-production-wind-down-2027-what-buyers-owners-should-know-usa.html" data-topic="Buying"><figure><img src="https://i.postimg.cc/8c55x3h4/1175c549-fb6e-48d9-8a52-2d3ad8a502b2.png" alt="Tesla Cybertruck outside a Texas factory, illustrating the announced 2027 production wind-down" loading="lazy" decoding="async"></figure>
+<div><span class="kicker">Buying</span><h2>Cybertruck production and purchase decisions</h2><p>Read the Texas factory report in context and test how a delivery delay could affect a Cybertruck order.</p></div></a>
 </div>
-
-  
-<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/609724e0b82f0d4a644ad503eb23964f"></script>
-<div id="container-609724e0b82f0d4a644ad503eb23964f"></div>
+<button type="button" id="clear" hidden>Clear filters</button>
+<aside class="ad" aria-label="Advertisement"><script async data-cfasync="false" src="https://bauval.org/21/609724e0b82f0d4a644ad503eb23964f"></script><div id="container-609724e0b82f0d4a644ad503eb23964f"></div></aside>
 </main>
-<footer>
-  <div class="fi">
-    <div class="fl">
-      <a href="../index.html">Home</a>
-      <a href="./">Blog</a>
-      <a href="../about.html">About Us</a>
-      <a href="../privacy.html">Privacy Policy</a>
-      <a href="../contact.html">Contact Us</a>
-    </div>
-    <p class="fc">© 2026 Tesla Price Calculator US. All rights reserved.</p>
-  </div>
-</footer>
+<footer><nav aria-label="Footer"><a href="/">Calculator</a><a href="/blog/">Blog</a><a href="/about.html">About Us</a><a href="/privacy.html">Privacy Policy</a><a href="/contact.html">Contact Us</a></nav><p>© 2026 Tesla Price Calculator US · Independent US guides. No affiliation with Tesla, Inc.</p></footer>
 <script data-cfasync="false" src="https://bauval.org/14/6db743f89bc9ce57048cab2a7682e06d"></script>
 </body>
 </html>
