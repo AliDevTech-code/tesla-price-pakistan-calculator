@@ -113,6 +113,21 @@ header .nav{position:relative}
 .mobile-menu{position:fixed!important;left:0;right:0;top:var(--menu-top,72px)!important;max-height:calc(100dvh - var(--menu-top,72px));overflow-y:auto;overscroll-behavior:contain;z-index:1001}
 @media(max-width:720px){.links{display:none!important}.menu-btn{display:inline-flex!important;align-items:center;justify-content:center}.mobile-menu{display:block}}
 @media(min-width:721px){.mobile-menu{display:none!important}}
+@media(max-width:920px){
+  .cb{grid-template-columns:minmax(0,1fr)}
+  .cf,.cr,.field,.grid2,.box,.field input,.field select{min-width:0}
+  .field input,.field select{font-size:16px;max-width:100%}
+  .row{flex-wrap:wrap;overflow-wrap:anywhere}
+  .v,.vt{margin-left:auto}
+}
+@media(max-width:480px){
+  .ch{padding:18px 16px 0}
+  .cb{padding:18px 16px}
+  .box{padding:14px}
+  .row{gap:4px 10px}
+  .row .l{flex:1 1 115px}
+  .field select{padding-inline:8px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Tesla Price Calculator US","url":"https://tesla-price-calculator-us.vercel.app/","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"Estimate Tesla out-the-door price, state and local EV incentives, monthly payment and fuel savings in the USA.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
@@ -354,8 +369,12 @@ function calc(){
 [msrp,tax,dest,fees,stateInc,down,apr,term].forEach(x=>x.addEventListener('input',calc));
 calc();
 </script>
+<!-- Adsterra social bar disabled. Restore by removing this comment wrapper.
 <script data-cfasync="false" src="https://bauval.org/14/6db743f89bc9ce57048cab2a7682e06d"></script>
+-->
+<!-- Adsterra native banner disabled. Restore by removing this comment wrapper.
 <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/609724e0b82f0d4a644ad503eb23964f"></script>
 <div id="container-609724e0b82f0d4a644ad503eb23964f"></div>
+-->
 </body>
 </html>

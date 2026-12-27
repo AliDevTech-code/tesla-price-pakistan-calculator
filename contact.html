@@ -58,6 +58,8 @@ header .nav{position:relative}
 .mobile-menu{position:fixed!important;left:0;right:0;top:var(--menu-top,72px)!important;max-height:calc(100dvh - var(--menu-top,72px));overflow-y:auto;overscroll-behavior:contain;z-index:1001}
 @media(max-width:720px){.links{display:none!important}.menu-btn{display:inline-flex!important;align-items:center;justify-content:center}.mobile-menu{display:block}}
 @media(min-width:721px){.mobile-menu{display:none!important}}
+main,.card,.card>div,.box>div{min-width:0;overflow-wrap:anywhere}
+@media(max-width:380px){main{padding:30px 16px}.card{padding:16px}.box{padding:10px;gap:8px}.box a{font-size:14px}}
 </style>
 <link rel="icon" type="image/png" href="img/favicon.ico.png"><style>.logo{white-space:nowrap!important;flex:0 0 auto!important;min-width:0!important;font-size:clamp(12px,3.6vw,15px)!important;gap:8px!important}.logo span{white-space:nowrap!important;display:inline-block!important}.logo img{display:block!important;width:30px!important;height:30px!important;max-width:30px!important;object-fit:contain!important;flex:0 0 30px!important}.nav{flex-wrap:nowrap!important;gap:10px!important}@media(max-width:380px){.logo{font-size:12px!important;gap:6px!important}.logo img{width:27px!important;height:27px!important;max-width:27px!important;flex-basis:27px!important}}</style></head>
 <body>
@@ -122,6 +124,8 @@ header .nav{position:relative}
 </section>
 </main>
 <footer><div class="fi"><div class="fl"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact Us</a></div><p class="fc">© 2026 Tesla Price Calculator US. All rights reserved.</p></div></footer>
+<!-- Adsterra social bar disabled. Restore by removing this comment wrapper.
 <script data-cfasync="false" src="https://bauval.org/14/6db743f89bc9ce57048cab2a7682e06d"></script>
+-->
 </body>
 </html>
